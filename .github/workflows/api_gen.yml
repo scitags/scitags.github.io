@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.9' # Automatically selects the latest 3.9.x release (or use '3.12')
+          python-version: '3.12' # Automatically selects the latest 3.9.x release (or use '3.12')
       - name: install dependencies
         run: |
           python -m pip install --upgrade pip
